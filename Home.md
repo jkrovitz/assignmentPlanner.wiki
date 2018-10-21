@@ -1,7 +1,6 @@
-# Internet Computing Project Proposal
+# The Workplace Web Scheduler 
 * Team members: <strong>Luke Brown, Jeremy Krovitz</strong>
 * Team Name: <strong>The Schedulers</strong>
-* Project Name: <strong>The Workplace Webscheduler</strong>
 
 ## Project Description 
 
@@ -17,6 +16,11 @@ This scheduler can also be used for functions such as finding common meeting tim
 ## Project Requirements 
 
 The project will involve having employers being able to select a type of calendar and then schedule an employee based off of the availability that the employee enters on their end. Both the employer and the employee will have a calendar. We are planning to use Python, specifically the Flask framework, HTML, Sass, CSS, JavaScript, jQuery, AJAX, and potentially PHP. 
+
+
+## [Checkout our first mockup!](https://docs.google.com/presentation/d/1ChZ-RWLUkILsuSAoOpQe9pgr9TXQMKKG-N7j_ziMrsU/preview?slide=id.g44a8f10460_1_5)
+
+
 
 ## Team Roles & Responsibilities 
 
