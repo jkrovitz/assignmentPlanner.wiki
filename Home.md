@@ -1,1 +1,1 @@
-Welcome to the BrownAndKrovitzInternetComputingCourseProject wiki!
+# Welcome to the Workplace Web Scheduler!
