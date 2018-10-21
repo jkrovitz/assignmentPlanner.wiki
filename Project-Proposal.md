@@ -1,10 +1,7 @@
-Team members: <strong>Luke Brown, Jeremy Krovitz</strong>
-
-Team Name: <strong>The Schedulers</strong>
-
-Project Name: <strong>The Workplace Webscheduler</strong>
-
 # Internet Computing Project Proposal
+Team members: <strong>Luke Brown, Jeremy Krovitz</strong>
+Team Name: <strong>The Schedulers</strong>
+Project Name: <strong>The Workplace Webscheduler</strong>
 
 ## Project Description 
 
