@@ -2,7 +2,7 @@
 
 ## On a Mac:
 
-1. Download the Workplace Web Scheduler code folder from Github. 
+1. Download the code folder from Github. 
 2. Open the terminal. 
 3. Type **cd**; and drag project folder into the terminal. 
 4. Press [Enter]. 
